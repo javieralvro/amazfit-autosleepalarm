@@ -1,0 +1,1 @@
+This repo contains a simple Amazfit app that allows users to schedule a wake-up alarm on their watch based on the number of hours that they wish to sleep. Once the watch detects that the user has fallen asleep, the countdown begins. If the user wakes up before the alarm goes off, it is automatically dismissed.
